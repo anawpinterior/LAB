@@ -1,0 +1,4 @@
+<model-viewer src="charite_university_hospital_-_operating_room.glb" ar ar-modes="scene-viewer webxr quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1"><button slot="ar-button" id="ar-button">
+        View in your space
+    </button>
+</model-viewer>
